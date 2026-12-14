@@ -1,6 +1,6 @@
 # TaskQueue
 
-A single-host background job queue with an HTTP API, independent workers and a durable SQLite database. The main demo kills a worker just after it claims a job, then shows the **same job ID** succeeding on the replacement worker.
+TaskQueue runs background jobs in Python. The API accepts jobs and stores them in SQLite. If a worker dies before it finishes, another worker can pick up the same job. The demo shows that happening.
 
 ```text
 API accepted the job: queued
