@@ -1,0 +1,11 @@
+services:
+  api:
+    build: .
+    ports: ["127.0.0.1:8000:8000"]
+    volumes: [queue-data:/data]
+  worker:
+    build: .
+    command: ["python", "worker.py"]
+    volumes: [queue-data:/data]
+volumes:
+  queue-data:
